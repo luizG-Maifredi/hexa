@@ -1,0 +1,29 @@
+
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+@font-face {
+  font-family: 'MinhaFonte';
+  src: url('./assets/fonts/MyscaryfontByLeandrink-Regular.otf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MinhaFonte';
+  src: url('./assets/fonts/MyscaryfontByLeandrink-Regular.otf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
